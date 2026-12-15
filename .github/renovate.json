@@ -3,7 +3,7 @@
   "extends": [
     "config:recommended",
     ":semanticCommitsDisabled",
-    "helpers:pinGitHubActionDigests"
+    "github>wcm-io/renovate-config:pin-github-action-digests"
   ],
   "labels": ["dependencies"],
   "packageRules": [
